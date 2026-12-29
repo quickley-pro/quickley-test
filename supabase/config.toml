@@ -1,0 +1,27 @@
+project_id = "rxgeaqmxlapwesxamsbh"
+
+[functions.notify-onesignal]
+verify_jwt = false
+
+[functions.send-otp]
+verify_jwt = false
+
+[functions.signup-otp-start]
+verify_jwt = false
+
+[functions.signup-otp-complete]
+verify_jwt = false
+
+[functions.verify-otp]
+verify_jwt = false
+
+[functions.reset-password-via-otp]
+verify_jwt = false
+
+[auth.passkey]
+enabled = true
+
+[auth.webauthn]
+rp_display_name = "Quickley"
+rp_id = "localhost"
+rp_origins = ["http://localhost:8080"]
