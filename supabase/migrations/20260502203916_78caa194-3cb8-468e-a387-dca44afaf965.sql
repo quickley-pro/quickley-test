@@ -1,0 +1,2 @@
+-- Deprecated: administrator roles must be assigned through a trusted
+-- deployment/admin process, never from a user-editable profile field.
